@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="container">
+    <h1> Finance Dashboard </h1>
+      </div>
+
+<div class="container2">
+    <label for="role">Select Role</label>
+    <select id="role">
+        <option value="Admin">Admin</option>
+        <option value="viewer">Viewer</option>
+    </select>
+</div>
+<br><br><br>
+<div class="main">
+    <div class="cards">
+        <div class="card">Balance: ₹50000</div>
+        <div class="card">Income: ₹20000</div>
+        <div class="card">Expense: ₹13000</div>
+    </div>
+
+    <div class="chart">
+        <h3>Spending Overview</h3>
+        <div class="bar income"></div>
+        <div class="bar expense"></div>
+    </div>
+
+    <div class="transactions">
+        <h3>Transactions</h3>
+        <input type="text" placeholder="Search..." id="search">
+        <ul id="list">
+            <li>Food - ₹200 - Expense</li>
+            <li>Bonus - ₹2000 - Income</li>
+            <li>Shopping - ₹7000 - Expense </li>
+        </ul>
+        <button id="addBtn">Add Transaction</button>
+    </div>
+
+    <div class="insights">
+        <h3>Insights</h3>
+        <p>Highest spending: Shopping</p>
+        <p>Monthly Expense: ₹7000</p>
+        <p>Message:The Shopping price is high</p>
+    </div>
+</div>
+ 
+<script src="script.js"></script>
+
+</body>
+</html>
